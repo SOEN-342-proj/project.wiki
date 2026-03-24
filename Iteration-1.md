@@ -1,5 +1,3 @@
-# Iteration 1
-
 ## Use-case diagram, including critical and non-critical use-cases
 <img width="663" height="1043" alt="image" src="https://github.com/user-attachments/assets/ebf30a08-7239-4b76-9127-e6c9edf9ccd3" />
 
