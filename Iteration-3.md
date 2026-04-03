@@ -49,7 +49,7 @@ This Diagram shows all the classes and their relationships, along with their inn
 
 ### Description:
 The Use Case Diagram shows all possible use cases a user may access in the system, as well categorizes them by critical and non critical
-<img width="1213" height="1638" alt="AddCollab" src="https://github.com/user-attachments/assets/981a6ef2-9381-458d-87ca-b9cd853cd573" />
+
 
 
 ## Export Task 
@@ -65,7 +65,7 @@ This SSD explains the steps for exporting a project to Calendar
 <img width="710" height="456" alt="ExportTtask" src="https://github.com/user-attachments/assets/98e4d7b6-752f-43e6-bb74-0729647d6568" />
 
 ## Export Task by Filter
-<img width="901" height="1826" alt="ExportFilterTask" src="https://github.com/SOEN-342-proj/project/blob/main/Artefacts/Iteration%203/NewSSDs/ExportFilterTask.png" />
+<img width="718" height="529"  alt="ExportFilterTask" src="https://github.com/SOEN-342-proj/project/blob/main/Artefacts/Iteration%203/NewSSDs/ExportFilterTask.png" />
 
 ### Description:
 This SSD shows the steps for exporting tasks based on set criteria
