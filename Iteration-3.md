@@ -44,7 +44,7 @@ This SSD explains the steps for importing tasks from external files into the sys
 ### Description: 
 This Diagram shows all the classes and their relationships, along with their inner variables and functions
 
-## Use Case Diagram
+## [Use Case Diagram](https://github.com/SOEN-342-proj/project/blob/750f7c6b228a2be2191be7be771b289d25ec1b9d/Artefacts/Iteration%203/UseCaseDiagram.png)
 <img width="4096" alt="UseCaseDiagram" src="https://github.com/user-attachments/assets/363b34cf-5688-4cfd-8c35-c4db403c3ce8" />
 
 ### Description:
