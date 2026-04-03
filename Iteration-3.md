@@ -50,13 +50,6 @@ This Diagram shows all the classes and their relationships, along with their inn
 ### Description:
 The Use Case Diagram shows all possible use cases a user may access in the system, as well categorizes them by critical and non critical
 
-
-
-## Export Task 
-
-### Description: 
-This SSD shows all the steps to export a task by ID
-
 ## Export Project
 <img width="718" height="529" alt="ExportTtask" src="https://github.com/SOEN-342-proj/project/blob/main/Artefacts/Iteration%203/NewSSDs/ExportTtask.png" />
 
