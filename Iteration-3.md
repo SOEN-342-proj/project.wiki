@@ -47,6 +47,7 @@ This SSD explains the steps for importing tasks from external files into the sys
 <a href="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" target="_blank">
   <img width="4096" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
 </a>
+
 ### Description: 
 This Diagram shows all the classes and their relationships, along with their inner variables and functions
 
