@@ -38,9 +38,15 @@ This SSD explains the steps for importing tasks from external files into the sys
 
 # Iteration 3 - New Diagrams
 
-## [Class Diagram](https://github.com/SOEN-342-proj/project/blob/750f7c6b228a2be2191be7be771b289d25ec1b9d/Artefacts/Iteration%203/ClassDiagram.png)
-<img width="4096" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
+<h2>
+  <a href="https://github.com/SOEN-342-proj/project/blob/750f7c6b228a2be2191be7be771b289d25ec1b9d/Artefacts/Iteration%203/ClassDiagram.png" target="_blank">
+    Class Diagram
+  </a>
+</h2>
 
+<a href="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" target="_blank">
+  <img width="4096" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
+</a>
 ### Description: 
 This Diagram shows all the classes and their relationships, along with their inner variables and functions
 
