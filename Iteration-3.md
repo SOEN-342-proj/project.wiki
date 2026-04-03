@@ -35,3 +35,37 @@ Describes the sequence for creating new tasks and validating their data.
 
 ### Description:
 This SSD explains the steps for importing tasks from external files into the system.
+
+# Iteration 3 - New Diagrams
+
+## Class Diagram
+<img width="4096" height="1766" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
+
+### Description: 
+This Diagram shows all the classes and their relationships, along with their inner variables and functions
+
+## Use Case Diagram
+<img width="4096" height="535" alt="UseCaseDiagram" src="https://github.com/user-attachments/assets/363b34cf-5688-4cfd-8c35-c4db403c3ce8" />
+
+### Description:
+The Use Case Diagram shows all possible use cases a user may access in the system, as well categorizes them by critical and non critical
+<img width="1213" height="1638" alt="AddCollab" src="https://github.com/user-attachments/assets/981a6ef2-9381-458d-87ca-b9cd853cd573" />
+
+## Export All Tasks
+<img width="718" height="529" alt="ExportAllTask" src="https://github.com/user-attachments/assets/4b0638ad-1c98-46b9-8311-2353606eb90e" />
+
+### Description: 
+This SSD explains the steps for exporting a project to Calendar
+<img width="710" height="456" alt="ExportTtask" src="https://github.com/user-attachments/assets/98e4d7b6-752f-43e6-bb74-0729647d6568" />
+
+## Export Single Task
+<img width="901" height="1826" alt="SSDExportICal" src="https://github.com/user-attachments/assets/ae537088-e06d-4c8d-9a27-eb71f72ea387" />
+
+### Description:
+This SSD shows the steps for exporting tasks based on different criteria
+
+## Show Overloaded Collaborators
+<img width="924" height="502" alt="SDDCollabView" src="https://github.com/user-attachments/assets/6be617bc-1ba6-4299-9b33-5cf75e82c97a" />
+
+### Description: 
+This SSD shows the steps for viewing the overload status of all collaborators
