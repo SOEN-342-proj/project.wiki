@@ -39,13 +39,13 @@ This SSD explains the steps for importing tasks from external files into the sys
 # Iteration 3 - New Diagrams
 
 ## Class Diagram
-<img width="4096" height="1766" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
+<img width="4096" alt="ClassDiagram" src="https://github.com/user-attachments/assets/c952c2e8-626b-4181-be60-dde44ef8d91c" />
 
 ### Description: 
 This Diagram shows all the classes and their relationships, along with their inner variables and functions
 
 ## Use Case Diagram
-<img width="4096" height="535" alt="UseCaseDiagram" src="https://github.com/user-attachments/assets/363b34cf-5688-4cfd-8c35-c4db403c3ce8" />
+<img width="4096" alt="UseCaseDiagram" src="https://github.com/user-attachments/assets/363b34cf-5688-4cfd-8c35-c4db403c3ce8" />
 
 ### Description:
 The Use Case Diagram shows all possible use cases a user may access in the system, as well categorizes them by critical and non critical
@@ -55,7 +55,6 @@ The Use Case Diagram shows all possible use cases a user may access in the syste
 
 ### Description: 
 This SSD explains the steps for exporting a project to Calendar
-<img width="710" height="456" alt="ExportTtask" src="https://github.com/user-attachments/assets/98e4d7b6-752f-43e6-bb74-0729647d6568" />
 
 ## Export Task by Filter
 <img width="718" height="529"  alt="ExportFilterTask" src="https://github.com/SOEN-342-proj/project/blob/main/Artefacts/Iteration%203/NewSSDs/ExportFilterTask.png" />
