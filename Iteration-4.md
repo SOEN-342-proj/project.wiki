@@ -31,15 +31,17 @@ The UML protocol state machine below illustrates the behavior of the task in the
 </a>
 ## OCL Constraints
 
-“A task cannot have more than 20 sub-tasks.”.
+The following OCL constraints define important business rules for the task management system.
 
+### 1. Maximum Number of Subtasks
+A task cannot have more than 20 subtasks.
+
+```ocl
 context Task
 inv MaxSubtasks:
     self.subtasks->size() <= 20
 
 -------------------------------------------
-
-“The number of open tasks without a due date should not exceed 50.”
 
 context System
 inv MaxOpenTasks:
@@ -49,12 +51,9 @@ inv MaxOpenTasks:
 
 -----------------------------------------
 
-“The limit for open tasks for each collaborator category is a positive integer.”
-(i.e. Senior collaborators are limited to 2 open tasks.)
-
 context Collaborator
-inv OpenTaskLimt
-  self.openTaskLimit > 0
+inv OpenTaskLimit:
+    self.openTaskLimit > 0
 
 -----------------------------------------
 
