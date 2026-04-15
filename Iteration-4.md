@@ -10,6 +10,7 @@ The domain model was updated to reflect the final structure of the system.
 The UML class diagram was updated to reflect the final structure and relationships between the classes in the system.
 
 <img src="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%203/ClassDiagram.png" width="1000">
+
 ## UML State Machine
 The UML protocol state machine below illustrates the behavior of the task in the final version of the system.
 
