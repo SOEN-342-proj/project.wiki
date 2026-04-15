@@ -1,4 +1,4 @@
-# Iteration 4 – Final Delivery
+# Iteration 4 – Final Delivery, State Machine & Demo Video
 
 ## Updated Domain Model
 The domain model was updated to reflect the final structure of the system.
