@@ -31,6 +31,8 @@ The UML protocol state machine below illustrates the behavior of the task in the
 </a>
 ## Data Model
 
+The UML data model below illustrates the structure of the final version of the system, including the relationships between tasks, projects, collaborators, tags, recurrence patterns, and activity tracking.
+
 <a href="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/datamodel.png">
     <img src="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/datamodel.png" width="900">
 </a>
