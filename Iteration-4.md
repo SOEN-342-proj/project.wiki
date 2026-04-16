@@ -29,38 +29,8 @@ The UML protocol state machine below illustrates the behavior of the task in the
 <a href="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/UML%20StateMachine.png">
   <img src="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/UML%20StateMachine.png" width="900">
 </a>
-## OCL Constraints
+## Data Model
 
-The following OCL constraints define important business rules for the task management system.
-
-### 1. Maximum Number of Subtasks
-A task cannot have more than 20 subtasks.
-
-```ocl
-context Task
-inv MaxSubtasks:
-    self.subtasks->size() <= 20
-
--------------------------------------------
-
-context System
-inv MaxOpenTasks:
-    self.tasks->select(t |
-        t.status = Status::OPEN and t.dueDate = null
-    )->size() <= 50
-
------------------------------------------
-
-context Collaborator
-inv OpenTaskLimit:
-    self.openTaskLimit > 0
-
------------------------------------------
-
-“No collaborator must be overloaded”. (the number of assigned tasks that are
-open should not exceed the limit.)
-
-context Collaborator
-inv NoOverload:
-    self.assignedTasks->select(t | t.status = Status::OPEN)->size()
-    <= self.openTaskLimit
+<a href="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/datamodel.png">
+    <img src="https://raw.githubusercontent.com/SOEN-342-proj/project/main/Artefacts/Iteration%204/datamodel.png" width="900">
+</a>
